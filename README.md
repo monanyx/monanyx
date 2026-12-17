@@ -1,7 +1,7 @@
 <!-- GENERATED FILE. Edit scripts/README.template.md instead. -->
 <div align="center">
 
-<a href="https://monanyx.github.io/monanyx/lab/"><img src="ecosystem/world.svg?e=27450" width="100%" alt="MONANYX: a live artificial-life ecosystem. Organisms forage, reproduce, mutate and get hunted."></a>
+<a href="https://monanyx.github.io/monanyx/lab/"><img src="ecosystem/world.svg?e=27900" width="100%" alt="MONANYX: a live artificial-life ecosystem. Organisms forage, reproduce, mutate and get hunted."></a>
 
 **This is not a GIF.** It's a real artificial-life simulation. Every dot carries a genome (speed, sensing range, body size, colour) that it passes on with mutations.
 The world lives in this repository, evolves on its own every day, and **reacts when you touch it.**
@@ -32,9 +32,9 @@ Nobody programmed these trends. They come out of selection pressure: predators, 
 
 | Trait | Epoch 1 | Now | Drift |
 |:--|--:|--:|--:|
-| Speed | 1.61 | 3.29 | +105% |
-| Sensing range | 58 | 51 | -12% |
-| Body size | 3.85 | 2.52 | -35% |
+| Speed | 1.61 | 3.30 | +105% |
+| Sensing range | 58 | 52 | -10% |
+| Body size | 3.85 | 2.52 | -34% |
 
 ### ◈ EVENT LOG
 
